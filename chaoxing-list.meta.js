@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         学习通学习仪表盘
 // @namespace    https://github.com/Cooanyh
-// @version      2.6.1
+// @version      2.6.2
 // @author       甜檸Cirtron (lcandy2); Modified by Coren
 // @description  【优化版】支持作业、考试与课程任务快速查看；提供深浅色主题、KPI概览、全局搜索、作业直达答题页、考试自动整卷预览、轻量/定时同步与配置导入导出。
 // @license      AGPL-3.0-or-later
@@ -13,6 +13,7 @@
 // @supportURL   https://github.com/hikari-666/xuexitong-list
 // @updateURL    https://raw.githubusercontent.com/hikari-666/xuexitong-list/main/chaoxing-list.meta.js
 // @downloadURL  https://raw.githubusercontent.com/hikari-666/xuexitong-list/main/chaoxing-list.user.js
+// 2026-12-25：个人空间首屏接管、样式时序及返回仪表盘闪屏修复（仅界面）。
 // 此衍生版由 hikari-666 于 2026-12-25 更新：界面液态玻璃样式、脚本名称和本仓库更新渠道。
 // @match        *://i.chaoxing.com/*
 // @match        *://i.mooc.chaoxing.com/space/index*
@@ -43,5 +44,5 @@
 // @connect      mooc1.chaoxing.com
 // @connect      i.chaoxing.com
 // @connect      task.chaoxing.com
-// @run-at       document-end
+// @run-at       document-start
 // ==/UserScript==

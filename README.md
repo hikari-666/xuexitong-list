@@ -1,8 +1,8 @@
 # 学习通学习仪表盘
 
-[![版本](https://img.shields.io/badge/版本-2.6.1-blue?style=flat-square)](CHANGELOG.md) [![许可证](https://img.shields.io/badge/协议-AGPL--3.0--or--later-green?style=flat-square)](LICENSE)
+[![版本](https://img.shields.io/badge/版本-2.6.2-blue?style=flat-square)](CHANGELOG.md) [![许可证](https://img.shields.io/badge/协议-AGPL--3.0--or--later-green?style=flat-square)](LICENSE)
 
-在超星学习通网页版集中查看待办、作业、考试和课程进度。v2.6.1 将工作台、学习通顶栏和左侧导航统一为冰蓝液态玻璃外观；原有搜索、筛选、跳转和同步方式不变。
+在超星学习通网页版集中查看待办、作业、考试和课程进度。v2.6.1 将工作台、学习通顶栏和左侧导航统一为冰蓝液态玻璃外观；原有搜索、筛选、跳转和同步方式不变。v2.6.2 修复打开个人空间时先后闪过原生内容、作业列表，以及从设置返回工作台时闪过整页占位的问题。
 
 [安装本仓库脚本](https://raw.githubusercontent.com/hikari-666/xuexitong-list/main/chaoxing-list.user.js) · [查看更新记录](CHANGELOG.md)
 
@@ -24,7 +24,9 @@
 2. 首次安装请打开[学习通学习仪表盘（本仓库）](https://raw.githubusercontent.com/hikari-666/xuexitong-list/main/chaoxing-list.user.js)，在管理器中确认安装。
 3. 登录[学习通网页版](https://i.chaoxing.com/)并刷新。后续可在脚本管理器中检查更新。
 
-**从旧版升级：** 本版从「学习通作业/考试/任务列表（优化版）」改名为「学习通学习仪表盘」。直接点安装可能会多出一份脚本。要沿用本机设置，先在旧仪表盘的设置中导出配置，再在脚本管理器中打开**原脚本的编辑器**，打开[本版源码页](https://github.com/hikari-666/xuexitong-list/blob/main/chaoxing-list.user.js)，用「Copy raw file」复制完整源码，覆盖编辑器中的旧内容并保存；刷新后核对原设置。若列表中已有新旧两项，只启用新版，保留旧项，必要时导入刚才的配置。
+**已安装本仓库 v2.6.1：** 在脚本管理器中检查更新，确认版本为 `2.6.2` 后刷新学习通，无需另装一份。
+
+**从上游旧版迁移：** 本仓库从「学习通作业/考试/任务列表（优化版）」改名为「学习通学习仪表盘」。直接点安装可能会多出一份脚本。要沿用本机设置，先在旧仪表盘的设置中导出配置，再在脚本管理器中打开**原脚本的编辑器**，打开[本版源码页](https://github.com/hikari-666/xuexitong-list/blob/main/chaoxing-list.user.js)，用「Copy raw file」复制完整源码，覆盖编辑器中的旧内容并保存；刷新后核对原设置。若列表中已有新旧两项，只启用新版，保留旧项，必要时导入刚才的配置。
 
 ## 使用与提示
 
@@ -38,7 +40,7 @@
 
 **v2.6.1 冰蓝玻璃界面（模拟数据，不是真实账号截图）**
 
-以下由本版工作台组件与原生导航的匿名离线示例渲染；使用模拟学校、账号及课程信息。
+以下为 v2.6.1 的稳定界面预览；v2.6.2 修正启动和返回过程，沿用相同外观。图片由工作台组件与原生导航的匿名离线示例渲染；使用模拟学校、账号及课程信息。
 
 | 浅色 | 深色 |
 | :---: | :---: |
@@ -60,11 +62,11 @@
 
 ## 验证说明
 
-冰蓝玻璃外观已在 Edge 159 的匿名离线样例中检查浅色、深色及 390 / 1440 CSS 像素宽度。2.6.1 发布稿通过 JavaScript 语法检查、脚本与更新元数据一致性检查，并确认除名称、版本和发布信息外与已验收界面版的代码一致。本版未在真实账号安装实测，也未改变原有权限、接口或核心业务逻辑。
+冰蓝玻璃外观已在 Edge 159 的匿名离线样例中检查浅色、深色及 390 / 1440 CSS 像素宽度。2.6.1 发布稿通过 JavaScript 语法检查、脚本与更新元数据一致性检查，并确认除名称、版本和发布信息外与已验收界面版的代码一致。v2.6.2 的首屏和返回过程使用实际 Edge 的离线模拟页面验证：两组旧版对照及九组新版场景均通过。未在真实账号替换安装实测。此修复将界面准备时机提前至 `document-start`，不增加授权项，不更改课程、任务和考试数据的读取或同步逻辑。
 
 ## 更新记录与历史归档
 
-- 本仓库当前版本为 **v2.6.1**，完整版本变更记录见 [CHANGELOG.md](CHANGELOG.md)。
+- 本仓库当前版本为 **v2.6.2**，完整版本变更记录见 [CHANGELOG.md](CHANGELOG.md)。
 - 如需回退旧版本（如 `v2.5.1`、`v2.3.0`），可在 [archive/](archive/README.md) 目录获取对应完整快照。
 
 ## 问题反馈
@@ -73,7 +75,7 @@
 
 ## 许可证与致谢
 
-本脚本采用 [GNU AGPL v3 或更高版本](LICENSE)（`AGPL-3.0-or-later`）。
+本脚本采用 [GNU AGPL v3 或更高版本](LICENSE)（`AGPL-3.0-or-later`）。内嵌的 [Vuetify 3.6.6](https://github.com/vuetifyjs/vuetify/tree/v3.6.6) 样式表使用 MIT 许可证；脚本中保留了该依赖的完整版权和许可声明。
 
 * **原作者**：[甜檸Cirtron (lcandy2)](https://github.com/lcandy2)
 * **原项目地址**：[chaoxing-assignment](https://github.com/lcandy2/user.js/tree/main/websites/chaoxing.com/chaoxing-assignment)
